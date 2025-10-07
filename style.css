@@ -1,0 +1,199 @@
+body {
+	background-color: black;
+}
+
+.generalcont {
+	display: flex;
+	justify-content: space-between;
+}
+
+.grey {
+	color: #7e7e7e;
+}
+
+.red {
+	color: #ff3b5c;
+}
+
+.white {
+	color: #ffffff;
+}
+
+img {
+	padding: 8px;
+}
+
+.cont1 {
+	display: flex;
+	flex-direction: row;
+}
+
+.o {
+	height: 20px;
+	position: absolute;
+	left: 11.6vh;
+	top: 2.2vh;
+}
+
+.cont2 {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: nowrap;
+	width: 250px;
+	min-width: 200px;
+}
+
+.blok1 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+	background-color: #212121;
+	border-radius: 20px;
+}
+
+.blok2 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok3 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok4 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok5 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok5 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok6 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+	height: 40px;
+	width: 60px;
+	margin-left: 5px;
+}
+
+.blok7 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok8 {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+
+.blok9 {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	background-color: #ff3b5c;
+	border-radius: 8px;
+	text-align: left;
+}
+
+.bigimg {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	width: 500px;
+}
+
+.cont4 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.cont5 {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: center;
+	flex-wrap: wrap;
+
+	width: 50vh;
+	height: 100vh;
+}
+
+.row {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+
+.centre-cont4 {
+	margin-top: 300px;
+	margin-left: 150px;
+	display: flex;
+	flex-direction: column;
+}
+
+.round {
+	background-color: #212121;
+	border-radius: 50%;
+}
+
+#around {
+	background-color: #212121;
+	border-radius: 50% 0% 0% 50%;
+}
+
+#around2 {
+	background-color: #212121;
+	border-radius: 0% 35% 35% 0%;
+	padding: 10px;
+}
+
+.phone {
+	height: 22px;
+}
+
+.bimg {
+	max-height: 750px;
+}
+
+.cont3 {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+}
+
+.icon {
+	background-color: #212121;
+	border-radius: 50%;
+}
+
+#txt {
+	align-items: center;
+}
+
+.acc {
+	border-radius: 50%;
+	align-items: center;
+}
+
+.contimgand3 {
+	display: flex;
+	flex-direction: row;
+	text-align: center;
+}
